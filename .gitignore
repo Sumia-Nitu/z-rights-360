@@ -1,0 +1,6 @@
+# NEVER upload these — they hold secret keys, personal data and API keys
+.env
+data/
+node_modules/
+*.log
+.DS_Store

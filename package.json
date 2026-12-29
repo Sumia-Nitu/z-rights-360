@@ -1,0 +1,12 @@
+{
+  "name": "z-rights-360",
+  "version": "1.0.0",
+  "description": "Z-Rights 360° — Bangladesh citizen legal intelligence platform (Bangla/English, AI legal assistant, complaint box, land law, rights, gazette tracker)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "engines": { "node": ">=18" },
+  "license": "MIT"
+}
