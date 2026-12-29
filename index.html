@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Z-Rights 360° — Bangladesh Citizen Legal Intelligence</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <meta name="theme-color" content="#006a4e" />
+</head>
+<body>
+  <header class="topbar">
+    <a href="#home" class="brand"><span class="logo">⚖</span><span><b data-i18n="brand">Z-Rights 360°</b><small data-i18n="tagline"></small></span></a>
+    <nav class="mainnav" id="mainnav"></nav>
+    <div class="actions">
+      <button class="chip" id="langBtn" title="Language / ভাষা">বাংলা</button>
+      <button class="chip" id="audioBtn" aria-label="Audio">🔊</button>
+      <a class="chip" id="acctBtn" href="#login" hidden>🔐</a>
+      <a class="chip" href="#settings" aria-label="Accessibility settings" title="Accessibility">♿</a>
+      <a class="chip danger" href="#emergency" data-i18n="emergency_btn">Emergency</a>
+      <button class="chip ghost" id="exitBtn" data-i18n="quick_exit" title="Leaves the site instantly">Quick exit</button>
+      <button class="chip ghost menu" id="menuBtn" aria-label="Menu">☰</button>
+    </div>
+  </header>
+
+  <main id="app"></main>
+
+  <footer class="footer">
+    <p id="disclaimer"></p>
+    <p class="muted"><a href="#privacy">Privacy policy</a> · Sources: <a href="http://bdlaws.minlaw.gov.bd/" target="_blank" rel="noopener">Laws of Bangladesh</a> · <a href="https://legislativediv.gov.bd/" target="_blank" rel="noopener">Legislative &amp; Parliamentary Affairs Division</a> · <a href="https://dpp.gov.bd/" target="_blank" rel="noopener">Bangladesh Government Press (Gazette)</a> · <a href="https://land.gov.bd/" target="_blank" rel="noopener">Ministry of Land</a></p>
+  </footer>
+
+  <div id="toast" class="toast"></div>
+
+  <script src="i18n.js"></script>
+  <script src="kb.js"></script>
+  <script src="kb-approvals.js"></script>
+  <script src="engine.js"></script>
+  <script src="app.js"></script>
+  <script src="app-account.js"></script>
+</body>
+</html>
